@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: 217 91% 40%;        /* professional medical blue */
+  --color-primary-light: 215 90% 55%;  /* light brand blue */
+  --color-primary-dark: 217 91% 25%;   /* deep navy blue */
+  --color-secondary: 210 100% 98%;     /* soft ice-blue background */
+  --color-accent: 172 80% 40%;         /* trustworthy medical teal */
+  --color-text: 217 30% 15%;           /* dark slate text */
+  --color-text-muted: 217 13% 45%;     /* readable gray text */
+  --color-background: 0 0% 100%;       /* clean white background */
+  --color-border: 214 32% 91%;         /* delicate divider border */
+}
+
+html, body {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+body {
+  color: hsl(var(--color-text));
+  background-color: hsl(var(--color-background));
+  font-family: 'Outfit', 'Inter', sans-serif;
+}
+
+/* Custom scrollbar for premium aesthetics */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(var(--color-secondary));
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--color-primary-light) / 0.4);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--color-primary-light) / 0.6);
+}
+
+/* Slide-in animation for drawer */
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
